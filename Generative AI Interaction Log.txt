@@ -1,0 +1,38 @@
+Generative AI Interaction Log
+Tool used: ChatGPT (OpenAI)
+Platform: https://chatgpt.com
+Project: House Prices Prediction (Regression Models)
+________________________________________
+1. Prompt Instructions
+•	Generate plain basic python code without using definition or exceptions or if else statements. Response should be concise. I informed that we would do a House Price Prediction project using Kaggle dataset.
+________________________________________
+6. Data Analysis
+•	Write a code to plot a distribution between Frequency and Price.
+•	Write a code to plot outliers in a linear regretion between GrLivArea and Sales Price. Put the outliers in red.
+•	Write a code that will return the number of outliers in SalePrice using the classic IQR rule.
+•	Write a code that removes extreme houses with very large living areas (over 4,500 sq ft).
+•	Write a code that will give me the top 10 strongest correlations with SalePrice, sorted from highest to lowest.
+•	Write a code with linear regression.________________________________________
+7. Model Building (Linear Regression)
+•	Write a code to prepare a Modeling Data
+________________________________________
+8. Linear Regression
+•	Write code for linear regression and report the RMSE, MAE, and R² values.
+________________________________________
+9. Polynomial Regression
+•	Write code for polynomial regression and report the RMSE, MAE, and R² values.
+________________________________________
+10. Multiple Variable Models
+•	Write a code for multiple variable models.
+________________________________________
+11. Ridge Regression
+•	Write code for Ridge Regression and report the RMSE, MAE, and R² values.________________________________________
+12. Hyperparameter Tuning
+•	Write a code for alpha and cross-validation.
+________________________________________
+Final Comparison Table
+ChatGPT was used as a generative AI assistant throughout the project to:
+•	Write code to compare the RMSE, MAE, and R² metrics across the three models.
+________________________________________
+
+
